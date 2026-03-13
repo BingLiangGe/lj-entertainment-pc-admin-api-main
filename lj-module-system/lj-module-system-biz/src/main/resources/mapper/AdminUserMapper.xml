@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.lj.iot.module.system.dal.mysql.user.AdminUserMapper">
+
+    <select id="deleteUser">
+       delete from  hotel_user_account where  id = #{userId}
+    </select>
+
+    <select id="deleteByTenantId">
+       delete from   hotel_user_account where  tenant_id = #{tenantId}
+    </select>
+
+    <!--<select id="selectListByTenantId" resultType="com.lj.iot.module.system.dal.dataobject.user.AdminUserDO">-->
+       <!--select * from  hotel_user_account where  tenant_id = #{tenantId}-->
+    <!--</select>-->
+
+</mapper>

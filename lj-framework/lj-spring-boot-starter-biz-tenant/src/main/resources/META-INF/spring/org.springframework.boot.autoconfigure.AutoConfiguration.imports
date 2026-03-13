@@ -1,0 +1,3 @@
+com.lj.iot.framework.tenant.config.LjTenantRpcAutoConfiguration
+com.lj.iot.framework.tenant.config.LjTenantAutoConfiguration
+com.lj.iot.framework.tenant.config.LjTenantMQAutoConfiguration

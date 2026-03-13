@@ -1,0 +1,2 @@
+com.lj.iot.framework.env.config.LjEnvWebAutoConfiguration
+com.lj.iot.framework.env.config.LjEnvRpcAutoConfiguration

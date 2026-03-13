@@ -1,0 +1,2 @@
+com.lj.iot.framework.datasource.config.LjDataSourceAutoConfiguration
+com.lj.iot.framework.mybatis.config.LjMybatisAutoConfiguration

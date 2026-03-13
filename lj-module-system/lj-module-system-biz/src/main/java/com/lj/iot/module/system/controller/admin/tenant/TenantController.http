@@ -1,0 +1,21 @@
+### 获取商户编号 /admin-api/system/get-id-by-name
+GET {{baseUrl}}/system/tenant/get-id-by-name?name=geliangbin
+
+### 创建商户 /admin-api/system/tenant/create
+POST {{baseUrl}}/system/tenant/create
+Content-Type: application/json
+Authorization: Bearer {{token}}
+tenant-id: {{adminTenentId}}
+
+{
+  "name": "岭捷",
+  "contactName": "",
+  "contactMobile": "15601691300",
+  "status": 0,
+  "domain": "https://www.lj.com",
+  "packageId": 110,
+  "expireTime": 1699545600000,
+  "accountCount": 20,
+  "username": "admin",
+  "password": "123321"
+}

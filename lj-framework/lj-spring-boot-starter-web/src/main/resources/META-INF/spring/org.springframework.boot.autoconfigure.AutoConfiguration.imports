@@ -1,0 +1,5 @@
+com.lj.iot.framework.apilog.config.LjApiLogAutoConfiguration
+com.lj.iot.framework.jackson.config.LjJacksonAutoConfiguration
+com.lj.iot.framework.swagger.config.LjSwaggerAutoConfiguration
+com.lj.iot.framework.web.config.LjWebAutoConfiguration
+com.lj.iot.framework.apilog.config.LjApiLogRpcAutoConfiguration

@@ -1,0 +1,2 @@
+org.springframework.boot.env.EnvironmentPostProcessor=\
+  com.lj.iot.framework.mybatis.config.IdTypeEnvironmentPostProcessor

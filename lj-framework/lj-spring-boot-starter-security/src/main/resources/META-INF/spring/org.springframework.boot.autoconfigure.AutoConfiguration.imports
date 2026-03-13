@@ -1,0 +1,3 @@
+com.lj.iot.framework.security.config.LjSecurityRpcAutoConfiguration
+com.lj.iot.framework.security.config.LjSecurityAutoConfiguration
+com.lj.iot.framework.security.config.LjWebSecurityConfigurerAdapter

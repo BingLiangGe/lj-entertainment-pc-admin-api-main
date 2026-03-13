@@ -1,0 +1,2 @@
+com.lj.iot.framework.idempotent.config.LjIdempotentConfiguration
+com.lj.iot.framework.lock4j.config.LjLock4jConfiguration

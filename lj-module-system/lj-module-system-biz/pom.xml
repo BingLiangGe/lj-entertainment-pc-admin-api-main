@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <groupId>com.lj.iot</groupId>
+        <artifactId>lj-module-system</artifactId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+    <artifactId>lj-module-system-biz</artifactId>
+    <packaging>jar</packaging>
+
+    <name>${project.artifactId}</name>
+    <version>1.0-SNAPSHOT</version>
+    <description>
+        system 模块下，我们放通用业务，支撑上层的核心业务。
+        例如说：用户、部门、权限、数据字典等等
+    </description>
+
+    <properties>
+        <server.port>8000</server.port>
+        <docker.image.prefix>192.168.0.97:5000</docker.image.prefix>
+        <docker.image.tag>1.2</docker.image.tag>
+    </properties>
+
+    <dependencies>
+        <!-- Spring Cloud 基础 -->
+        <dependency>
+            <groupId>org.springframework.cloud</groupId>
+            <artifactId>spring-cloud-starter-bootstrap</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-env</artifactId>
+        </dependency>
+
+        <!-- 依赖服务 -->
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-module-system-api</artifactId>
+            <version>${revision}</version>
+        </dependency>
+
+        <!-- 业务组件 -->
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-banner</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-biz-operatelog</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-biz-sms</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-biz-dict</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-biz-data-permission</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-biz-social</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-biz-tenant</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-biz-error-code</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-biz-ip</artifactId>
+        </dependency>
+
+        <!-- Web 相关 -->
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-security</artifactId>
+        </dependency>
+
+        <!-- DB 相关 -->
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-mybatis</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-redis</artifactId>
+        </dependency>
+
+        <!-- RPC 远程调用相关 -->
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-rpc</artifactId>
+        </dependency>
+
+        <!-- Registry 注册中心相关 -->
+        <dependency>
+            <groupId>com.alibaba.cloud</groupId>
+            <artifactId>spring-cloud-starter-alibaba-nacos-discovery</artifactId>
+        </dependency>
+
+        <!-- Config 配置中心相关 -->
+        <dependency>
+            <groupId>com.alibaba.cloud</groupId>
+            <artifactId>spring-cloud-starter-alibaba-nacos-config</artifactId>
+        </dependency>
+
+        <!-- Job 定时任务相关 -->
+        <!--<dependency>-->
+            <!--<groupId>com.lj.iot</groupId>-->
+            <!--<artifactId>lj-spring-boot-starter-job</artifactId>-->
+        <!--</dependency>-->
+
+        <!-- 消息队列相关 -->
+        <!--<dependency>-->
+            <!--<groupId>com.lj.iot</groupId>-->
+            <!--<artifactId>lj-spring-boot-starter-mq</artifactId>-->
+        <!--</dependency>-->
+
+        <!-- 服务保障相关  -->
+<!--        <dependency>-->
+<!--            <groupId>com.lj.iot</groupId>-->
+<!--            <artifactId>lj-spring-boot-starter-protection</artifactId>-->
+<!--        </dependency>-->
+
+        <!-- Test 测试相关 -->
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- 工具类相关 -->
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-excel</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-captcha</artifactId>
+        </dependency>
+
+<!--        <dependency>-->
+<!--            <groupId>org.springframework.boot</groupId>-->
+<!--            <artifactId>spring-boot-starter-mail</artifactId>-->
+<!--        </dependency>-->
+
+        <!-- 监控相关 -->
+        <dependency>
+            <groupId>com.lj.iot</groupId>
+            <artifactId>lj-spring-boot-starter-monitor</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>io.swagger</groupId>
+            <artifactId>swagger-annotations</artifactId>
+            <version>1.5.20</version>
+            <scope>compile</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>com.lj.iot.common</groupId>
+            <artifactId>common-storage</artifactId>
+            <version>0.0.1-SNAPSHOT</version>
+            <scope>compile</scope>
+            <exclusions>
+                <exclusion>
+                    <groupId>io.minio</groupId>
+                    <artifactId>minio</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <dependency>
+            <groupId>io.minio</groupId>
+            <artifactId>minio</artifactId>
+            <version>7.0.2</version>
+            <scope>compile</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>com.lj.iot.common</groupId>
+            <artifactId>common-sms</artifactId>
+            <version>0.0.1-SNAPSHOT</version>
+        </dependency>
+
+    </dependencies>
+    <build>
+        <!-- 设置构建的 jar 包名 -->
+        <finalName>${project.artifactId}</finalName>
+        <plugins>
+            <!-- 打包 -->
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <version>${spring.boot.version}</version>
+                <executions>
+                    <execution>
+                        <goals>
+                            <goal>repackage</goal> <!-- 将引入的 jar 打入其中 -->
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+
+            <plugin>
+                <groupId>com.spotify</groupId>
+                <artifactId>dockerfile-maven-plugin</artifactId>
+                <version>1.4.9</version>
+                <executions>
+                    <execution>
+                        <id>build-image</id>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>build</goal>
+                        </goals>
+                    </execution>
+                    <execution>
+                        <id>push-image</id>
+                        <phase>deploy</phase>
+                        <goals>
+                            <goal>push</goal>
+                        </goals>
+                    </execution>
+                </executions>
+                <configuration>
+                    <repository>${docker.image.prefix}/${project.artifactId}</repository>
+                    <tag>${docker.image.tag}</tag>
+                    <buildArgs>
+                        <JAR_FILE>${project.build.finalName}.jar</JAR_FILE>
+                    </buildArgs>
+                    <contextDirectory>target</contextDirectory>
+                </configuration>
+            </plugin>
+        </plugins>
+
+        <resources>
+            <resource>
+                <directory>src/main/resources</directory>
+                <filtering>true</filtering>
+                <excludes>
+                    <exclude>docker/*</exclude>
+                </excludes>
+            </resource>
+            <resource>
+                <directory>src/main/resources/docker</directory>
+                <filtering>true</filtering>
+                <targetPath>../</targetPath>
+            </resource>
+        </resources>
+    </build>
+
+    <distributionManagement>
+        <!-- Maven 上传设置 -->
+        <repository>
+            <id>nexus</id>   <!-- 保持和Settings.xml中配置的Server ID一致 -->
+            <name>snapshots</name>
+            <url>http://192.168.0.96:8081/repository/maven-snapshots/</url>  <!-- 推送到Maven仓库的maven-releases下 -->
+        </repository>
+    </distributionManagement>
+
+</project>

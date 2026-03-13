@@ -1,0 +1,2 @@
+com.lj.iot.framework.tracer.config.LjTracerAutoConfiguration
+com.lj.iot.framework.tracer.config.LjMetricsAutoConfiguration
